@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09T20:49:56.465Z",
+  "generated_at": "2026-11-09T20:49:58.208Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -170,6 +170,102 @@
       "last_pushed_at": "2026-08-10T20:39:10.869Z",
       "language": "python",
       "lines": 20
+    },
+    "problem:5": {
+      "kind": "problem",
+      "id": "5",
+      "title": "Scalar Multiplication of a Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/5",
+      "path": "problems/0005-scalar-multiplication-of-a-matrix",
+      "first_solved_at": "2026-08-11T00:11:46.730Z",
+      "last_pushed_at": "2026-08-11T00:11:46.730Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:76": {
+      "kind": "problem",
+      "id": "76",
+      "title": "Calculate Cosine Similarity Between Vectors",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/76",
+      "path": "problems/0076-calculate-cosine-similarity-between-vectors",
+      "first_solved_at": "2026-08-11T14:16:42.450Z",
+      "last_pushed_at": "2026-08-11T14:16:42.450Z",
+      "language": "python",
+      "lines": 14
+    },
+    "math:5": {
+      "kind": "math",
+      "id": "5",
+      "title": "Gradient Descent Updates",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/5",
+      "path": "math/0005-gradient-descent-updates",
+      "first_solved_at": "2026-08-11T14:41:31.568Z",
+      "last_pushed_at": "2026-08-11T14:41:31.568Z"
+    },
+    "problem:15": {
+      "kind": "problem",
+      "id": "15",
+      "title": "Linear Regression Using Gradient Descent",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/15",
+      "path": "problems/0015-linear-regression-using-gradient-descent",
+      "first_solved_at": "2026-08-11T15:47:18.638Z",
+      "last_pushed_at": "2026-08-11T15:47:18.638Z",
+      "language": "python",
+      "lines": 28
+    },
+    "math:18": {
+      "kind": "math",
+      "id": "18",
+      "title": "Descriptive Statistics",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/18",
+      "path": "math/0018-descriptive-statistics",
+      "first_solved_at": "2026-08-11T18:20:16.342Z",
+      "last_pushed_at": "2026-08-11T18:20:16.342Z"
+    },
+    "math:19": {
+      "kind": "math",
+      "id": "19",
+      "title": "Probability Fundamentals",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/19",
+      "path": "math/0019-probability-fundamentals",
+      "first_solved_at": "2026-08-11T19:04:02.281Z",
+      "last_pushed_at": "2026-08-11T19:04:02.281Z"
+    },
+    "math:33": {
+      "kind": "math",
+      "id": "33",
+      "title": "Expectation and Variance Algebra",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/33",
+      "path": "math/0033-expectation-and-variance-algebra",
+      "first_solved_at": "2026-08-11T21:02:47.818Z",
+      "last_pushed_at": "2026-08-11T21:02:47.818Z"
+    },
+    "problem:78": {
+      "kind": "problem",
+      "id": "78",
+      "title": "Descriptive Statistics Calculator",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/78",
+      "path": "problems/0078-descriptive-statistics-calculator",
+      "first_solved_at": "2026-08-11T23:17:45.365Z",
+      "last_pushed_at": "2026-08-11T23:17:45.365Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
