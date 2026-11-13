@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09T20:50:04.118Z",
+  "generated_at": "2026-12-28T14:27:29.168Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -397,6 +397,43 @@
       "last_pushed_at": "2026-08-13T11:02:23.578Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:168": {
+      "kind": "problem",
+      "id": "168",
+      "title": "Calculate Conditional Probability from Data",
+      "difficulty": "easy",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/168",
+      "path": "problems/0168-calculate-conditional-probability-from-data",
+      "first_solved_at": "2026-11-13T20:00:25.542Z",
+      "last_pushed_at": "2026-11-13T20:00:25.542Z",
+      "language": "python",
+      "lines": 18
+    },
+    "problem:180": {
+      "kind": "problem",
+      "id": "180",
+      "title": "Conditional Probability from Joint Distribution",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/180",
+      "path": "problems/0180-conditional-probability-from-joint-distribution",
+      "first_solved_at": "2026-11-13T21:10:24.199Z",
+      "last_pushed_at": "2026-11-13T21:10:24.199Z",
+      "language": "python",
+      "lines": 21
+    },
+    "math:20": {
+      "kind": "math",
+      "id": "20",
+      "title": "Bayes' Theorem",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/20",
+      "path": "math/0020-bayes-theorem",
+      "first_solved_at": "2026-11-13T22:15:15.395Z",
+      "last_pushed_at": "2026-11-13T22:15:15.395Z"
     }
   }
 }
