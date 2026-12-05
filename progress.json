@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:27:34.567Z",
+  "generated_at": "2026-12-28T14:27:36.700Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -630,6 +630,58 @@
       "last_pushed_at": "2026-12-04T13:00:51.093Z",
       "language": "python",
       "lines": 2
+    },
+    "intuition:better-than-average": {
+      "kind": "intuition",
+      "id": "better-than-average",
+      "title": "Better than guessing the average?",
+      "difficulty": "easy",
+      "category": "Is it real?",
+      "url": "https://www.deep-ml.com/intuition/better-than-average",
+      "path": "intuition/better-than-average-better-than-guessing-the-average",
+      "first_solved_at": "2026-12-05T15:27:04.446Z",
+      "last_pushed_at": "2026-12-05T15:27:04.446Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:192": {
+      "kind": "problem",
+      "id": "192",
+      "title": "Implement the Huber Loss Function",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/192",
+      "path": "problems/0192-implement-the-huber-loss-function",
+      "first_solved_at": "2026-12-05T17:41:29.294Z",
+      "last_pushed_at": "2026-12-05T17:41:29.294Z",
+      "language": "python",
+      "lines": 1
+    },
+    "intuition:same-birthday": {
+      "kind": "intuition",
+      "id": "same-birthday",
+      "title": "Same birthday in the room",
+      "difficulty": "easy",
+      "category": "Counting chances",
+      "url": "https://www.deep-ml.com/intuition/same-birthday",
+      "path": "intuition/same-birthday-same-birthday-in-the-room",
+      "first_solved_at": "2026-12-05T22:43:39.299Z",
+      "last_pushed_at": "2026-12-05T22:43:39.299Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:246": {
+      "kind": "problem",
+      "id": "246",
+      "title": "Birthday Problem Probability",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/246",
+      "path": "problems/0246-birthday-problem-probability",
+      "first_solved_at": "2026-12-05T22:51:59.004Z",
+      "last_pushed_at": "2026-12-05T22:51:59.004Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
