@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:27:38.980Z",
+  "generated_at": "2026-12-28T14:27:41.163Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -728,6 +728,110 @@
       "path": "problems/0211-two-sample-t-test-implementation",
       "first_solved_at": "2026-12-06T16:37:57.310Z",
       "last_pushed_at": "2026-12-06T16:37:57.310Z",
+      "language": "python",
+      "lines": 1
+    },
+    "problem:243": {
+      "kind": "problem",
+      "id": "243",
+      "title": "Compute Covariance from Joint Probability Mass Function",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/243",
+      "path": "problems/0243-compute-covariance-from-joint-probability-mass-function",
+      "first_solved_at": "2026-12-07T00:44:42.447Z",
+      "last_pushed_at": "2026-12-07T00:44:42.447Z",
+      "language": "python",
+      "lines": 1
+    },
+    "intuition:rare-disease-test": {
+      "kind": "intuition",
+      "id": "rare-disease-test",
+      "title": "The rare disease test",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/rare-disease-test",
+      "path": "intuition/rare-disease-test-the-rare-disease-test",
+      "first_solved_at": "2026-12-07T10:27:14.164Z",
+      "last_pushed_at": "2026-12-07T10:27:14.164Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:336": {
+      "kind": "problem",
+      "id": "336",
+      "title": "Compute Posterior Probability using Bayes' Theorem",
+      "difficulty": "easy",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/336",
+      "path": "problems/0336-compute-posterior-probability-using-bayes-theorem",
+      "first_solved_at": "2026-12-07T10:28:48.664Z",
+      "last_pushed_at": "2026-12-07T10:28:48.664Z",
+      "language": "python",
+      "lines": 1
+    },
+    "intuition:how-many-heads": {
+      "kind": "intuition",
+      "id": "how-many-heads",
+      "title": "How many heads?",
+      "difficulty": "easy",
+      "category": "Shapes of chance",
+      "url": "https://www.deep-ml.com/intuition/how-many-heads",
+      "path": "intuition/how-many-heads-how-many-heads",
+      "first_solved_at": "2026-12-07T13:42:11.148Z",
+      "last_pushed_at": "2026-12-07T13:42:11.148Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:79": {
+      "kind": "problem",
+      "id": "79",
+      "title": "Binomial Distribution Probability",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/79",
+      "path": "problems/0079-binomial-distribution-probability",
+      "first_solved_at": "2026-12-07T13:44:27.261Z",
+      "last_pushed_at": "2026-12-07T13:44:27.261Z",
+      "language": "python",
+      "lines": 18
+    },
+    "intuition:how-surprising": {
+      "kind": "intuition",
+      "id": "how-surprising",
+      "title": "How surprising?",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/how-surprising",
+      "path": "intuition/how-surprising-how-surprising",
+      "first_solved_at": "2026-12-07T14:26:52.185Z",
+      "last_pushed_at": "2026-12-07T14:26:52.185Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:205": {
+      "kind": "problem",
+      "id": "205",
+      "title": "Entropy & Cross-Entropy",
+      "difficulty": "medium",
+      "category": "Information Theory",
+      "url": "https://www.deep-ml.com/problems/205",
+      "path": "problems/0205-entropy-cross-entropy",
+      "first_solved_at": "2026-12-07T14:38:25.242Z",
+      "last_pushed_at": "2026-12-07T14:38:25.242Z",
+      "language": "python",
+      "lines": 1
+    },
+    "problem:204": {
+      "kind": "problem",
+      "id": "204",
+      "title": "Mutual Information",
+      "difficulty": "medium",
+      "category": "Information Theory",
+      "url": "https://www.deep-ml.com/problems/204",
+      "path": "problems/0204-mutual-information",
+      "first_solved_at": "2026-12-07T15:31:52.044Z",
+      "last_pushed_at": "2026-12-07T15:31:52.044Z",
       "language": "python",
       "lines": 1
     }
