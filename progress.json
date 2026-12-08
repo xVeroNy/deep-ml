@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:27:41.163Z",
+  "generated_at": "2026-12-28T14:27:43.696Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -832,6 +832,58 @@
       "path": "problems/0204-mutual-information",
       "first_solved_at": "2026-12-07T15:31:52.044Z",
       "last_pushed_at": "2026-12-07T15:31:52.044Z",
+      "language": "python",
+      "lines": 1
+    },
+    "problem:138": {
+      "kind": "problem",
+      "id": "138",
+      "title": "Find the Best Gini-Based Split for a Binary Decision Tree",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/138",
+      "path": "problems/0138-find-the-best-gini-based-split-for-a-binary-decision-tree",
+      "first_solved_at": "2026-12-08T09:08:41.663Z",
+      "last_pushed_at": "2026-12-08T09:08:41.663Z",
+      "language": "python",
+      "lines": 1
+    },
+    "intuition:reward-now-or-later": {
+      "kind": "intuition",
+      "id": "reward-now-or-later",
+      "title": "A reward now or later",
+      "difficulty": "easy",
+      "category": "Learning from rewards",
+      "url": "https://www.deep-ml.com/intuition/reward-now-or-later",
+      "path": "intuition/reward-now-or-later-a-reward-now-or-later",
+      "first_solved_at": "2026-12-08T16:17:40.900Z",
+      "last_pushed_at": "2026-12-08T16:17:40.900Z",
+      "language": "python",
+      "lines": 7
+    },
+    "intuition:where-does-the-weather-settle": {
+      "kind": "intuition",
+      "id": "where-does-the-weather-settle",
+      "title": "Where does the weather settle?",
+      "difficulty": "easy",
+      "category": "Shapes of chance",
+      "url": "https://www.deep-ml.com/intuition/where-does-the-weather-settle",
+      "path": "intuition/where-does-the-weather-settle-where-does-the-weather-settle",
+      "first_solved_at": "2026-12-08T20:59:20.706Z",
+      "last_pushed_at": "2026-12-08T20:59:20.706Z",
+      "language": "python",
+      "lines": 16
+    },
+    "problem:132": {
+      "kind": "problem",
+      "id": "132",
+      "title": "Simulate Markov Chain Transitions",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/132",
+      "path": "problems/0132-simulate-markov-chain-transitions",
+      "first_solved_at": "2026-12-08T21:27:14.723Z",
+      "last_pushed_at": "2026-12-08T21:27:14.723Z",
       "language": "python",
       "lines": 1
     }
