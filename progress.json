@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:27:43.696Z",
+  "generated_at": "2026-12-28T14:27:46.412Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -886,6 +886,69 @@
       "last_pushed_at": "2026-12-08T21:27:14.723Z",
       "language": "python",
       "lines": 1
+    },
+    "math:55": {
+      "kind": "math",
+      "id": "55",
+      "title": "Bellman Expectation for State and Action Values",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/55",
+      "path": "math/0055-bellman-expectation-for-state-and-action-values",
+      "first_solved_at": "2026-12-09T13:30:16.554Z",
+      "last_pushed_at": "2026-12-09T13:30:16.554Z"
+    },
+    "problem:464": {
+      "kind": "problem",
+      "id": "464",
+      "title": "Bellman Expectation Equation for State-Value Function",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/464",
+      "path": "problems/0464-bellman-expectation-equation-for-state-value-function",
+      "first_solved_at": "2026-12-09T15:21:09.770Z",
+      "last_pushed_at": "2026-12-09T15:21:09.770Z",
+      "language": "python",
+      "lines": 1
+    },
+    "problem:558": {
+      "kind": "problem",
+      "id": "558",
+      "title": "Compute RL Backup Operations for Value Functions",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/558",
+      "path": "problems/0558-compute-rl-backup-operations-for-value-functions",
+      "first_solved_at": "2026-12-09T19:45:13.524Z",
+      "last_pushed_at": "2026-12-09T19:45:13.524Z",
+      "language": "python",
+      "lines": 1
+    },
+    "problem:466": {
+      "kind": "problem",
+      "id": "466",
+      "title": "Optimal Policy Extraction from Q-Values",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/466",
+      "path": "problems/0466-optimal-policy-extraction-from-q-values",
+      "first_solved_at": "2026-12-09T21:46:19.779Z",
+      "last_pushed_at": "2026-12-09T21:46:19.779Z",
+      "language": "python",
+      "lines": 1
+    },
+    "problem:171": {
+      "kind": "problem",
+      "id": "171",
+      "title": "Minimax Algorithm for Tic-Tac-Toe",
+      "difficulty": "medium",
+      "category": "Game Theory",
+      "url": "https://www.deep-ml.com/problems/171",
+      "path": "problems/0171-minimax-algorithm-for-tic-tac-toe",
+      "first_solved_at": "2026-12-09T23:26:57.847Z",
+      "last_pushed_at": "2026-12-09T23:26:57.847Z",
+      "language": "python",
+      "lines": 2
     }
   }
 }
