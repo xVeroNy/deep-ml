@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**77** solved · 44 problems · 0 labs · 26 math · 7 intuition
+**84** solved · 46 problems · 0 labs · 28 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -42,6 +42,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Compute Covariance from Joint Probability Mass Function](https://www.deep-ml.com/problems/243) | medium | 2026-12-07 | [solution](problems/0243-compute-covariance-from-joint-probability-mass-function) |
 | [Conditional Probability from Joint Distribution](https://www.deep-ml.com/problems/180) | medium | 2026-11-13 | [solution](problems/0180-conditional-probability-from-joint-distribution) |
 | [Entropy & Cross-Entropy](https://www.deep-ml.com/problems/205) | medium | 2026-12-07 | [solution](problems/0205-entropy-cross-entropy) |
+| [Evaluate Expected Value in a Markov Decision Process](https://www.deep-ml.com/problems/166) | medium | 2026-12-10 | [solution](problems/0166-evaluate-expected-value-in-a-markov-decision-process) |
 | [Find the Best Gini-Based Split for a Binary Decision Tree](https://www.deep-ml.com/problems/138) | medium | 2026-12-08 | [solution](problems/0138-find-the-best-gini-based-split-for-a-binary-decision-tree) |
 | [Implement the Huber Loss Function](https://www.deep-ml.com/problems/192) | medium | 2026-12-05 | [solution](problems/0192-implement-the-huber-loss-function) |
 | [Jensen-Shannon Divergence](https://www.deep-ml.com/problems/203) | medium | 2026-11-14 | [solution](problems/0203-jensen-shannon-divergence) |
@@ -55,6 +56,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Quotient Rule for Derivatives](https://www.deep-ml.com/problems/312) | medium | 2026-08-02 | [solution](problems/0312-quotient-rule-for-derivatives) |
 | [Simulate Markov Chain Transitions](https://www.deep-ml.com/problems/132) | medium | 2026-12-08 | [solution](problems/0132-simulate-markov-chain-transitions) |
 | [Stochastic Gradient Descent Step for Linear Regression](https://www.deep-ml.com/problems/802) | medium | 2026-12-04 | [solution](problems/0802-stochastic-gradient-descent-step-for-linear-regression) |
+| [Gambler's Problem: Value Iteration](https://www.deep-ml.com/problems/164) | hard | 2026-12-10 | [solution](problems/0164-gambler-s-problem-value-iteration) |
 | [Two-Sample T-Test Implementation](https://www.deep-ml.com/problems/211) | hard | 2026-12-06 | [solution](problems/0211-two-sample-t-test-implementation) |
 
 ## Math
@@ -63,6 +65,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-08-02 | [solution](math/0001-derivatives-and-gradients) |
 | [Descriptive Statistics](https://www.deep-ml.com/math-problems/18) | easy | 2026-08-11 | [solution](math/0018-descriptive-statistics) |
+| [Discounted Return and the Geometric Series](https://www.deep-ml.com/math-problems/54) | easy | 2026-12-10 | [solution](math/0054-discounted-return-and-the-geometric-series) |
 | [Expectation and Variance Algebra](https://www.deep-ml.com/math-problems/33) | easy | 2026-08-11 | [solution](math/0033-expectation-and-variance-algebra) |
 | [Gradient Descent Updates](https://www.deep-ml.com/math-problems/5) | easy | 2026-08-11 | [solution](math/0005-gradient-descent-updates) |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-08-07 | [solution](math/0009-matrix-basics) |
@@ -70,6 +73,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-08-06 | [solution](math/0007-vector-operations) |
 | [Bayes' Theorem](https://www.deep-ml.com/math-problems/20) | medium | 2026-11-13 | [solution](math/0020-bayes-theorem) |
 | [Bellman Expectation for State and Action Values](https://www.deep-ml.com/math-problems/55) | medium | 2026-12-09 | [solution](math/0055-bellman-expectation-for-state-and-action-values) |
+| [Bellman Optimality and the Greedy Policy](https://www.deep-ml.com/math-problems/56) | medium | 2026-12-10 | [solution](math/0056-bellman-optimality-and-the-greedy-policy) |
 | [Common Distributions I: Bernoulli, Binomial, Uniform](https://www.deep-ml.com/math-problems/21) | medium | 2026-11-14 | [solution](math/0021-common-distributions-i-bernoulli-binomial-uniform) |
 | [Common Distributions II: Normal, Poisson, Exponential](https://www.deep-ml.com/math-problems/22) | medium | 2026-11-14 | [solution](math/0022-common-distributions-ii-normal-poisson-exponential) |
 | [Covariance and Correlation](https://www.deep-ml.com/math-problems/17) | medium | 2026-08-12 | [solution](math/0017-covariance-and-correlation) |
@@ -94,8 +98,11 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [A reward now or later](https://www.deep-ml.com/intuition/reward-now-or-later) | easy | 2026-12-08 | [solution](intuition/reward-now-or-later-a-reward-now-or-later) |
 | [Better than guessing the average?](https://www.deep-ml.com/intuition/better-than-average) | easy | 2026-12-05 | [solution](intuition/better-than-average-better-than-guessing-the-average) |
+| [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-10 | [solution](intuition/fair-share-fair-share) |
+| [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-10 | [solution](intuition/grade-calculator-grade-calculator) |
 | [How many heads?](https://www.deep-ml.com/intuition/how-many-heads) | easy | 2026-12-07 | [solution](intuition/how-many-heads-how-many-heads) |
 | [How surprising?](https://www.deep-ml.com/intuition/how-surprising) | easy | 2026-12-07 | [solution](intuition/how-surprising-how-surprising) |
+| [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-10 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-05 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
 | [The rare disease test](https://www.deep-ml.com/intuition/rare-disease-test) | easy | 2026-12-07 | [solution](intuition/rare-disease-test-the-rare-disease-test) |
 | [Where does the weather settle?](https://www.deep-ml.com/intuition/where-does-the-weather-settle) | easy | 2026-12-08 | [solution](intuition/where-does-the-weather-settle-where-does-the-weather-settle) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:27:46.412Z",
+  "generated_at": "2026-12-28T14:27:48.880Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -949,6 +949,93 @@
       "last_pushed_at": "2026-12-09T23:26:57.847Z",
       "language": "python",
       "lines": 2
+    },
+    "problem:164": {
+      "kind": "problem",
+      "id": "164",
+      "title": "Gambler's Problem: Value Iteration",
+      "difficulty": "hard",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/164",
+      "path": "problems/0164-gambler-s-problem-value-iteration",
+      "first_solved_at": "2026-12-10T13:27:35.865Z",
+      "last_pushed_at": "2026-12-10T13:27:35.865Z",
+      "language": "python",
+      "lines": 1
+    },
+    "intuition:fair-share": {
+      "kind": "intuition",
+      "id": "fair-share",
+      "title": "Fair share",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/fair-share",
+      "path": "intuition/fair-share-fair-share",
+      "first_solved_at": "2026-12-10T16:52:09.800Z",
+      "last_pushed_at": "2026-12-10T16:52:09.800Z",
+      "language": "python",
+      "lines": 6
+    },
+    "intuition:grade-calculator": {
+      "kind": "intuition",
+      "id": "grade-calculator",
+      "title": "Grade calculator",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/grade-calculator",
+      "path": "intuition/grade-calculator-grade-calculator",
+      "first_solved_at": "2026-12-10T17:03:28.231Z",
+      "last_pushed_at": "2026-12-10T17:03:28.231Z",
+      "language": "python",
+      "lines": 7
+    },
+    "math:54": {
+      "kind": "math",
+      "id": "54",
+      "title": "Discounted Return and the Geometric Series",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/54",
+      "path": "math/0054-discounted-return-and-the-geometric-series",
+      "first_solved_at": "2026-12-10T17:07:15.267Z",
+      "last_pushed_at": "2026-12-10T17:07:15.267Z"
+    },
+    "intuition:fair-price": {
+      "kind": "intuition",
+      "id": "fair-price",
+      "title": "Is the bet worth it?",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/fair-price",
+      "path": "intuition/fair-price-is-the-bet-worth-it",
+      "first_solved_at": "2026-12-10T17:41:44.666Z",
+      "last_pushed_at": "2026-12-10T17:41:44.666Z",
+      "language": "python",
+      "lines": 8
+    },
+    "math:56": {
+      "kind": "math",
+      "id": "56",
+      "title": "Bellman Optimality and the Greedy Policy",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/56",
+      "path": "math/0056-bellman-optimality-and-the-greedy-policy",
+      "first_solved_at": "2026-12-10T19:27:15.467Z",
+      "last_pushed_at": "2026-12-10T19:27:15.467Z"
+    },
+    "problem:166": {
+      "kind": "problem",
+      "id": "166",
+      "title": "Evaluate Expected Value in a Markov Decision Process",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/166",
+      "path": "problems/0166-evaluate-expected-value-in-a-markov-decision-process",
+      "first_solved_at": "2026-12-10T20:29:30.988Z",
+      "last_pushed_at": "2026-12-10T20:29:30.988Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
