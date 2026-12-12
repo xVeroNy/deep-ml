@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:27:51.128Z",
+  "generated_at": "2026-12-28T14:27:53.207Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -1060,6 +1060,32 @@
       "path": "problems/1138-running-median-of-a-data-stream",
       "first_solved_at": "2026-12-11T11:51:27.858Z",
       "last_pushed_at": "2026-12-11T11:51:27.858Z",
+      "language": "python",
+      "lines": 1
+    },
+    "intuition:zoom-in": {
+      "kind": "intuition",
+      "id": "zoom-in",
+      "title": "Zoom in",
+      "difficulty": "easy",
+      "category": "Computer vision",
+      "url": "https://www.deep-ml.com/intuition/zoom-in",
+      "path": "intuition/zoom-in-zoom-in",
+      "first_solved_at": "2026-12-12T15:39:57.918Z",
+      "last_pushed_at": "2026-12-12T15:39:57.918Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:1140": {
+      "kind": "problem",
+      "id": "1140",
+      "title": "Simple Order Book (Insert/Cancel/Match)",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/1140",
+      "path": "problems/1140-simple-order-book-insert-cancel-match",
+      "first_solved_at": "2026-12-12T17:19:44.384Z",
+      "last_pushed_at": "2026-12-12T17:19:44.384Z",
       "language": "python",
       "lines": 1
     }
