@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:27:53.207Z",
+  "generated_at": "2026-12-28T14:27:55.295Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -1086,6 +1086,32 @@
       "path": "problems/1140-simple-order-book-insert-cancel-match",
       "first_solved_at": "2026-12-12T17:19:44.384Z",
       "last_pushed_at": "2026-12-12T17:19:44.384Z",
+      "language": "python",
+      "lines": 1
+    },
+    "intuition:which-sum-comes-up-most": {
+      "kind": "intuition",
+      "id": "which-sum-comes-up-most",
+      "title": "Which sum comes up most?",
+      "difficulty": "easy",
+      "category": "Counting chances",
+      "url": "https://www.deep-ml.com/intuition/which-sum-comes-up-most",
+      "path": "intuition/which-sum-comes-up-most-which-sum-comes-up-most",
+      "first_solved_at": "2026-12-13T16:45:52.995Z",
+      "last_pushed_at": "2026-12-13T16:45:52.995Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:1139": {
+      "kind": "problem",
+      "id": "1139",
+      "title": "Simulate Two-Dice Sum Distribution",
+      "difficulty": "easy",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/1139",
+      "path": "problems/1139-simulate-two-dice-sum-distribution",
+      "first_solved_at": "2026-12-13T16:50:59.821Z",
+      "last_pushed_at": "2026-12-13T16:50:59.821Z",
       "language": "python",
       "lines": 1
     }
