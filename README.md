@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**94** solved · 53 problems · 0 labs · 28 math · 13 intuition
+**96** solved · 53 problems · 0 labs · 30 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -81,6 +81,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Bayes' Theorem](https://www.deep-ml.com/math-problems/20) | medium | 2026-11-13 | [solution](math/0020-bayes-theorem) |
 | [Bellman Expectation for State and Action Values](https://www.deep-ml.com/math-problems/55) | medium | 2026-12-09 | [solution](math/0055-bellman-expectation-for-state-and-action-values) |
 | [Bellman Optimality and the Greedy Policy](https://www.deep-ml.com/math-problems/56) | medium | 2026-12-10 | [solution](math/0056-bellman-optimality-and-the-greedy-policy) |
+| [Classification Trees: Gini, Entropy and Information Gain](https://www.deep-ml.com/math-problems/113) | medium | 2026-12-24 | [solution](math/0113-classification-trees-gini-entropy-and-information-gain) |
 | [Common Distributions I: Bernoulli, Binomial, Uniform](https://www.deep-ml.com/math-problems/21) | medium | 2026-11-14 | [solution](math/0021-common-distributions-i-bernoulli-binomial-uniform) |
 | [Common Distributions II: Normal, Poisson, Exponential](https://www.deep-ml.com/math-problems/22) | medium | 2026-11-14 | [solution](math/0022-common-distributions-ii-normal-poisson-exponential) |
 | [Covariance and Correlation](https://www.deep-ml.com/math-problems/17) | medium | 2026-08-12 | [solution](math/0017-covariance-and-correlation) |
@@ -93,6 +94,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-08-02 | [solution](math/0002-multivariate-calculus) |
 | [Multivariate Gaussians](https://www.deep-ml.com/math-problems/36) | medium | 2026-12-06 | [solution](math/0036-multivariate-gaussians) |
 | [Orthogonality and Projections](https://www.deep-ml.com/math-problems/14) | medium | 2026-08-12 | [solution](math/0014-orthogonality-and-projections) |
+| [Regression Trees and Recursive Binary Splitting](https://www.deep-ml.com/math-problems/112) | medium | 2026-12-24 | [solution](math/0112-regression-trees-and-recursive-binary-splitting) |
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-08-12 | [solution](math/0013-solving-linear-systems) |
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-12-06 | [solution](math/0027-statistical-inference) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-08-07 | [solution](math/0008-vector-norms-and-linear-independence) |

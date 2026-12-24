@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:27:57.427Z",
+  "generated_at": "2026-12-28T14:27:59.815Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -1166,6 +1166,28 @@
       "last_pushed_at": "2026-12-14T14:30:37.664Z",
       "language": "python",
       "lines": 1
+    },
+    "math:113": {
+      "kind": "math",
+      "id": "113",
+      "title": "Classification Trees: Gini, Entropy and Information Gain",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/113",
+      "path": "math/0113-classification-trees-gini-entropy-and-information-gain",
+      "first_solved_at": "2026-12-24T14:26:05.870Z",
+      "last_pushed_at": "2026-12-24T14:26:05.870Z"
+    },
+    "math:112": {
+      "kind": "math",
+      "id": "112",
+      "title": "Regression Trees and Recursive Binary Splitting",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/112",
+      "path": "math/0112-regression-trees-and-recursive-binary-splitting",
+      "first_solved_at": "2026-12-24T15:21:06.504Z",
+      "last_pushed_at": "2026-12-24T15:21:06.504Z"
     }
   }
 }
