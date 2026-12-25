@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:27:59.815Z",
+  "generated_at": "2026-12-28T14:28:02.021Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -1188,6 +1188,19 @@
       "path": "math/0112-regression-trees-and-recursive-binary-splitting",
       "first_solved_at": "2026-12-24T15:21:06.504Z",
       "last_pushed_at": "2026-12-24T15:21:06.504Z"
+    },
+    "problem:806": {
+      "kind": "problem",
+      "id": "806",
+      "title": "CART Recursive Tree Builder",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/806",
+      "path": "problems/0806-cart-recursive-tree-builder",
+      "first_solved_at": "2026-12-25T02:35:53.396Z",
+      "last_pushed_at": "2026-12-25T02:35:53.396Z",
+      "language": "python",
+      "lines": 1
     }
   }
 }
