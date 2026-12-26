@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:28:02.021Z",
+  "generated_at": "2026-12-28T14:28:04.773Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -1201,6 +1201,58 @@
       "last_pushed_at": "2026-12-25T02:35:53.396Z",
       "language": "python",
       "lines": 1
+    },
+    "problem:3": {
+      "kind": "problem",
+      "id": "3",
+      "title": "Reshape Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/3",
+      "path": "problems/0003-reshape-matrix",
+      "first_solved_at": "2026-12-26T22:33:08.695Z",
+      "last_pushed_at": "2026-12-26T22:33:08.695Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:371": {
+      "kind": "problem",
+      "id": "371",
+      "title": "Calculate Number of Parameters in Neural Network",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/371",
+      "path": "problems/0371-calculate-number-of-parameters-in-neural-network",
+      "first_solved_at": "2026-12-26T22:39:46.168Z",
+      "last_pushed_at": "2026-12-26T22:39:46.168Z",
+      "language": "python",
+      "lines": 18
+    },
+    "problem:1994": {
+      "kind": "problem",
+      "id": "1994",
+      "title": "Run the Digit Network Forward",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1994",
+      "path": "problems/1994-run-the-digit-network-forward",
+      "first_solved_at": "2026-12-26T23:07:13.755Z",
+      "last_pushed_at": "2026-12-26T23:07:13.755Z",
+      "language": "python",
+      "lines": 17
+    },
+    "problem:42": {
+      "kind": "problem",
+      "id": "42",
+      "title": "Implement ReLU Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/42",
+      "path": "problems/0042-implement-relu-activation-function",
+      "first_solved_at": "2026-12-26T23:14:12.757Z",
+      "last_pushed_at": "2026-12-26T23:14:12.757Z",
+      "language": "python",
+      "lines": 4
     }
   }
 }
