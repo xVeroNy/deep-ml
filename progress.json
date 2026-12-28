@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:29:25.248Z",
+  "generated_at": "2026-12-29T23:29:28.471Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -1440,6 +1440,45 @@
       "last_pushed_at": "2026-12-27T22:55:00.836Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:1995": {
+      "kind": "problem",
+      "id": "1995",
+      "title": "Train a Tiny MLP on Your Value Engine",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1995",
+      "path": "problems/1995-train-a-tiny-mlp-on-your-value-engine",
+      "first_solved_at": "2026-12-28T02:02:52.651Z",
+      "last_pushed_at": "2026-12-28T02:02:52.651Z",
+      "language": "python",
+      "lines": 156
+    },
+    "problem:886": {
+      "kind": "problem",
+      "id": "886",
+      "title": "Run One Training Step: Forward, Loss, Backward, Optimizer",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/886",
+      "path": "problems/0886-run-one-training-step-forward-loss-backward-optimizer",
+      "first_solved_at": "2026-12-28T02:22:36.016Z",
+      "last_pushed_at": "2026-12-28T02:22:36.016Z",
+      "language": "python",
+      "lines": 18
+    },
+    "problem:299": {
+      "kind": "problem",
+      "id": "299",
+      "title": "Implement Tick Bars Sampling",
+      "difficulty": "medium",
+      "category": "Financial Engineering",
+      "url": "https://www.deep-ml.com/problems/299",
+      "path": "problems/0299-implement-tick-bars-sampling",
+      "first_solved_at": "2026-12-28T16:41:11.928Z",
+      "last_pushed_at": "2026-12-28T16:41:11.928Z",
+      "language": "python",
+      "lines": 2
     }
   }
 }
