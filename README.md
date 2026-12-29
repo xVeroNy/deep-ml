@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**119** solved · 72 problems · 0 labs · 34 math · 13 intuition
+**120** solved · 73 problems · 0 labs · 34 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -66,6 +66,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Gradient Descent Variants with MSE Loss](https://www.deep-ml.com/problems/47) | medium | 2026-12-27 | [solution](problems/0047-implement-gradient-descent-variants-with-mse-loss) |
 | [Implement the Huber Loss Function](https://www.deep-ml.com/problems/192) | medium | 2026-12-05 | [solution](problems/0192-implement-the-huber-loss-function) |
 | [Implement Tick Bars Sampling](https://www.deep-ml.com/problems/299) | medium | 2026-12-28 | [solution](problems/0299-implement-tick-bars-sampling) |
+| [Implement Volume Bars Sampling](https://www.deep-ml.com/problems/300) | medium | 2026-12-29 | [solution](problems/0300-implement-volume-bars-sampling) |
 | [Jensen-Shannon Divergence](https://www.deep-ml.com/problems/203) | medium | 2026-11-14 | [solution](problems/0203-jensen-shannon-divergence) |
 | [Learning Curve Generator for Bias-Variance Diagnosis](https://www.deep-ml.com/problems/800) | medium | 2026-12-14 | [solution](problems/0800-learning-curve-generator-for-bias-variance-diagnosis) |
 | [Matrix Rank](https://www.deep-ml.com/problems/329) | medium | 2026-08-13 | [solution](problems/0329-matrix-rank) |

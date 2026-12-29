@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:29:28.471Z",
+  "generated_at": "2027-01-01T15:11:34.945Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -1477,6 +1477,19 @@
       "path": "problems/0299-implement-tick-bars-sampling",
       "first_solved_at": "2026-12-28T16:41:11.928Z",
       "last_pushed_at": "2026-12-28T16:41:11.928Z",
+      "language": "python",
+      "lines": 2
+    },
+    "problem:300": {
+      "kind": "problem",
+      "id": "300",
+      "title": "Implement Volume Bars Sampling",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/300",
+      "path": "problems/0300-implement-volume-bars-sampling",
+      "first_solved_at": "2026-12-29T00:59:46.092Z",
+      "last_pushed_at": "2026-12-29T00:59:46.092Z",
       "language": "python",
       "lines": 2
     }
